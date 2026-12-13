@@ -95,10 +95,9 @@ def chat():
             },
             json={
                 "models": ["google/gemma-4-26b-a4b-it:free", "openrouter/free"],
-                "max_tokens": 450,
+                "max_tokens": 700,
                 "messages": [
-                    {"role": "system", "content": WEBSITE_CONTEXT + "\nJawab ringkas dan padat."},
-                    {"role": "user", "content": user_message},
+                {"role": "system", "content": WEBSITE_CONTEXT + "\nJawab ringkas, jangan pakai tabel (|), cukup pakai poin-poin."},                    {"role": "user", "content": user_message},
                 ],
             },
             timeout=30,
