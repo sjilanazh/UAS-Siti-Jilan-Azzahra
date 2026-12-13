@@ -51,7 +51,7 @@ def chat():
                     {"role": "user", "content": user_message},
                 ],
             },
-            timeout=25,
+            timeout=60,
         )
 
         result = response.json()
