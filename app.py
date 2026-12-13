@@ -94,7 +94,11 @@ def chat():
                 "Content-Type": "application/json",
             },
             json={
-                "model": "google/gemma-4-26b-a4b-it:free",
+                "models": [
+                    "nvidia/nemotron-3.5-lightning:free",
+                    "meta/muse-ember-1.1:free",
+                    "openrouter/free",
+                ],
                 "max_tokens": 700,
                 "messages": [
                     {"role": "system", "content": WEBSITE_CONTEXT + "\nJawab ringkas, jangan pakai tabel (|), cukup pakai poin-poin."},
