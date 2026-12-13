@@ -94,9 +94,10 @@ def chat():
                 "Content-Type": "application/json",
             },
             json={
-                "model": "openrouter/free",
+                "models": ["google/gemma-4-26b-a4b-it:free", "openrouter/free"],
+                "max_tokens": 450,
                 "messages": [
-                    {"role": "system", "content": WEBSITE_CONTEXT},
+                    {"role": "system", "content": WEBSITE_CONTEXT + "\nJawab ringkas dan padat."},
                     {"role": "user", "content": user_message},
                 ],
             },
