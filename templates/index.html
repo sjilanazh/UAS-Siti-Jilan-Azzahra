@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelajah Nusantara - Panduan Lengkap Wisata Indonesia</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #f8fafc; margin: 0; color: #1e293b; }
+    header {
+      background: linear-gradient(135deg, #0f766e, #0284c7);
+      color: #fff; padding: 36px 20px; text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin: 8px 0 0; opacity: 0.92; }
+    .container { max-width: 1020px; margin: 28px auto; padding: 0 20px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px; margin-bottom: 32px;
+    }
+    .card {
+      background: #fff; padding: 20px; border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05); border: 1px solid #e2e8f0;
+    }
+    .card h3 { margin: 0 0 10px; color: #0f766e; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; }
+    .card p { font-size: 0.88rem; line-height: 1.5; margin: 6px 0; color: #475569; }
+    .badge {
+      display: inline-block; background: #e0f2fe; color: #0369a1;
+      font-size: 0.78rem; font-weight: 600; padding: 3px 8px; border-radius: 6px; margin-bottom: 8px;
+    }
+    .chat-section {
+      background: #fff; padding: 24px; border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06); border: 1px solid #e2e8f0;
+    }
+    .chat-section h2 { margin: 0 0 6px; font-size: 1.3rem; }
+    .chat-sub { margin: 0 0 12px; font-size: 0.9rem; color: #64748b; }
+    .chat-box {
+      height: 260px; overflow-y: auto; border: 1px solid #e2e8f0;
+      border-radius: 8px; padding: 14px; background: #f9fafb; margin: 14px 0;
+    }
+    .msg { margin-bottom: 12px; line-height: 1.55; font-size: 0.95rem; white-space: pre-wrap; }
+    .msg.user { text-align: right; color: #0284c7; font-weight: 500; }
+    .msg.ai { text-align: left; color: #1e293b; background: #e0f2fe; padding: 10px 12px; border-radius: 8px; }
+    .input-row { display: flex; gap: 10px; }
+    input[type="text"] {
+      flex: 1; padding: 11px 14px; border: 1px solid #cbd5e1;
+      border-radius: 8px; font-size: 0.95rem;
+    }
+    button {
+      padding: 11px 20px; background: #0f766e; color: #fff; border: none;
+      border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer;
+    }
+    button:disabled { background: #94a3b8; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jelajah Nusantara</h1>
+    <p>Panduan Lengkap Wisata, Kuliner, Oleh-Oleh, Transportasi & Tips Liburan Indonesia</p>
+  </header>
+
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <h3>Yogyakarta</h3>
+        <span class="badge">Budget: Rp250rb – Rp500rb/hari</span>
+        <p><strong>Wisata:</strong> Candi Prambanan, Malioboro, Parangtritis, Taman Sari</p>
+        <p><strong>Kuliner:</strong> Gudeg Yu Djum, Sate Klathak, Bakmi Jawa</p>
+        <p><strong>Oleh-oleh:</strong> Bakpia Pathok, Yangko, Batik</p>
+        <p><strong>Akses:</strong> Stasiun Tugu/Lempuyangan, Bandara YIA, TransJogja</p>
+        <p><strong>Waktu Terbaik:</strong> Mei – September</p>
+        <p><strong>Tips:</strong> Pesan tiket Prambanan online agar tidak antre.</p>
+      </div>
+
+      <div class="card">
+        <h3>Bandung</h3>
+        <span class="badge">Budget: Rp300rb – Rp600rb/hari</span>
+        <p><strong>Wisata:</strong> Kawah Putih, Lembang Park & Zoo, Jalan Braga, Dusun Bambu</p>
+        <p><strong>Kuliner:</strong> Batagor, Seblak, Surabi, Mie Kocok</p>
+        <p><strong>Oleh-oleh:</strong> Kartika Sari, Peuyeum, Tahu Susu Lembang</p>
+        <p><strong>Akses:</strong> Kereta Cepat Whoosh, Argo Parahyangan, Tol Cipularang</p>
+        <p><strong>Waktu Terbaik:</strong> Senin – Kamis (hindari macet weekend)</p>
+        <p><strong>Tips:</strong> Bawa jaket tebal untuk area Lembang dan Ciwidey.</p>
+      </div>
+
+      <div class="card">
+        <h3>Bali</h3>
+        <span class="badge">Budget: Rp450rb – Rp900rb/hari</span>
+        <p><strong>Wisata:</strong> Pantai Kuta, Uluwatu, Ubud, Tanah Lot, Nusa Penida</p>
+        <p><strong>Kuliner:</strong> Ayam Betutu, Sate Lilit, Nasi Campur Bali</p>
+        <p><strong>Oleh-oleh:</strong> Pie Susu, Kacang Disco, Kopi Kintamani</p>
+        <p><strong>Akses:</strong> Bandara Ngurah Rai, Trans Metro Dewata, sewa motor</p>
+        <p><strong>Waktu Terbaik:</strong> April – Oktober</p>
+        <p><strong>Tips:</strong> Datang ke Uluwatu/Tanah Lot sore hari untuk sunset.</p>
+      </div>
+
+      <div class="card">
+        <h3>Lombok</h3>
+        <span class="badge">Budget: Rp350rb – Rp700rb/hari</span>
+        <p><strong>Wisata:</strong> Mandalika, Gili Trawangan, Rinjani, Bukit Merese</p>
+        <p><strong>Kuliner:</strong> Ayam Taliwang, Plecing Kangkung, Sate Bulayak</p>
+        <p><strong>Oleh-oleh:</strong> Dodol Rumput Laut, Mutiara, Kain Tenun Sasak</p>
+        <p><strong>Akses:</strong> Bandara Lombok (LOP), Pelabuhan Bangsal</p>
+        <p><strong>Waktu Terbaik:</strong> Mei – September (laut tenang)</p>
+        <p><strong>Tips:</strong> Naik perahu umum di Pelabuhan Bangsal agar lebih hemat.</p>
+      </div>
+
+      <div class="card">
+        <h3>Klaten</h3>
+        <span class="badge">Budget: Rp200rb – Rp400rb/hari</span>
+        <p><strong>Wisata:</strong> Candi Plaosan, Umbul Ponggok, Umbul Manten, Rowo Jombor</p>
+        <p><strong>Kuliner:</strong> Sop Ayam Pak Min, Nasi Tumpang Lethok, Soto Bebek</p>
+        <p><strong>Oleh-oleh:</strong> Keripik Belut, Slondok, Kain Lurik Pedan</p>
+        <p><strong>Akses:</strong> KRL Solo–Jogja (Stasiun Klaten), Tol Solo–Jogja</p>
+        <p><strong>Waktu Terbaik:</strong> Pagi hari (07.00–10.00 WIB)</p>
+        <p><strong>Tips:</strong> Bawa baju ganti & casing anti-air saat ke Umbul Ponggok.</p>
+      </div>
+
+      <div class="card">
+        <h3>Cirebon</h3>
+        <span class="badge">Budget: Rp250rb – Rp500rb/hari</span>
+        <p><strong>Wisata:</strong> Keraton Kasepuhan, Gua Sunyaragi, Kampung Batik Trusmi</p>
+        <p><strong>Kuliner:</strong> Empal Gentong, Nasi Jamblang, Tahu Gejrot, Docang</p>
+        <p><strong>Oleh-oleh:</strong> Batik Mega Mendung, Sirup Tjampolay, Kerupuk Melarat</p>
+        <p><strong>Akses:</strong> Stasiun Kejaksan/Prujakan, Tol Cipali</p>
+        <p><strong>Waktu Terbaik:</strong> Pagi atau sore hari</p>
+        <p><strong>Tips:</strong> Belanja batik langsung di pengrajin Kampung Trusmi.</p>
+      </div>
+    </div>
+
+    <div class="chat-section">
+      <h2>Tanya Asisten AI Seputar Website Ini</h2>
+      <p class="chat-sub">Tanyakan rekomendasi rute, transportasi, oleh-oleh, waktu terbaik, atau tips liburan dari 6 kota di atas.</p>
+      <div id="chatBox" class="chat-box">
+        <div class="msg ai">Halo! Mau tanya transportasi ke Klaten, oleh-oleh Cirebon, waktu terbaik ke Bali, atau minta dibuatkan rencana liburan? Silakan ketik di bawah!</div>
+      </div>
+      <div class="input-row">
+        <input type="text" id="userInput" placeholder="Contoh: Naik apa ke Klaten dari Jogja? / Oleh-oleh khas Cirebon?" onkeypress="if(event.key==='Enter') kirimPesan()">
+        <button id="sendBtn" onclick="kirimPesan()">Kirim</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    async function kirimPesan() {
+      const input = document.getElementById("userInput");
+      const btn = document.getElementById("sendBtn");
+      const chatBox = document.getElementById("chatBox");
+      const teks = input.value.trim();
+
+      if (!teks) return;
+
+      chatBox.innerHTML += `<div class="msg user">${teks}</div>`;
+      input.value = "";
+      btn.disabled = true;
+      btn.textContent = "Mengetik...";
+
+      const loadingId = "load-" + Date.now();
+      chatBox.innerHTML += `<div id="${loadingId}" class="msg ai">Sedang mencari jawaban...</div>`;
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      try {
+        const res = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: teks })
+        });
+        const data = await res.json();
+        const loadingEl = document.getElementById(loadingId);
+
+        if (!res.ok) {
+          loadingEl.textContent = "Error: " + (data.error || "Gagal memproses.");
+        } else {
+          loadingEl.textContent = data.reply;
+        }
+      } catch (err) {
+        document.getElementById(loadingId).textContent = "Gagal terhubung ke server.";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Kirim";
+        chatBox.scrollTop = chatBox.scrollHeight;
+      }
+    }
+  </script>
+
+</body>
+</html>
