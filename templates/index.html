@@ -276,17 +276,20 @@
     }
 
     function formatMarkdown(text) {
-      return text
+    return text
         .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-        .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+        .replace(/^#{1,6}\s+(.*)$/gm, "<strong>$1</strong>")
+        .replace(/^---$/gm, "<hr style='border:0;border-top:1px solid #e2e8f0;margin:8px 0;'>")
+        .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+        .replace(/^- (.*)$/gm, "• $1");
     }
 
     async function kirimPesan() {
-      const input = document.getElementById("userInput");
-      const btn = document.getElementById("sendBtn");
-      const chatBox = document.getElementById("chatBox");
-      const teks = input.value.trim();
-      if (!teks) return;
+    const input = document.getElementById("userInput");
+    const btn = document.getElementById("sendBtn");
+    const chatBox = document.getElementById("chatBox");
+    const teks = input.value.trim();
+    if (!teks) return;
 
       const userDiv = document.createElement("div");
       userDiv.className = "msg user";
