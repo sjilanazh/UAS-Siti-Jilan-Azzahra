@@ -9,7 +9,8 @@ Data di website Jelajah Nusantara:
 4. Lombok: Wisata (Mandalika, Gili Trawangan, Rinjani, Bukit Merese). Kuliner (Ayam Taliwang, Plecing Kangkung, Sate Bulayak). Oleh-oleh (Dodol Rumput Laut, Mutiara, Tenun Sasak). Akses (Bandara LOP, Pelabuhan Bangsal). Waktu terbaik (Mei-Sep). Budget Rp350rb-700rb/hari. Tips: naik perahu umum di Bangsal agar hemat.
 5. Klaten: Wisata (Candi Plaosan, Umbul Ponggok, Umbul Manten, Rowo Jombor, Bukit Sidoguro). Kuliner (Sop Ayam Pak Min, Nasi Tumpang Lethok, Soto Bebek). Oleh-oleh (Keripik Belut, Slondok, Kain Lurik Pedan). Akses (KRL Solo-Jogja turun Stasiun Klaten, Tol Solo-Jogja). Waktu terbaik (pagi 07.00-10.00 WIB). Budget Rp200rb-400rb/hari. Tips: bawa baju ganti & casing anti-air di Umbul Ponggok.
 6. Cirebon: Wisata (Keraton Kasepuhan, Gua Sunyaragi, Kampung Batik Trusmi). Kuliner (Empal Gentong, Nasi Jamblang, Tahu Gejrot, Docang). Oleh-oleh (Batik Mega Mendung, Sirup Tjampolay, Kerupuk Melarat). Akses (Stasiun Kejaksan/Prujakan, Tol Cipali). Waktu terbaik (pagi/sore). Budget Rp250rb-500rb/hari. Tips: belanja batik langsung di Kampung Trusmi.
-
+7. Labuan Bajo: Wisata (Pulau Komodo, Pulau Padar, Pink Beach, Gua Rangko). Kuliner (Ikan Kuah Asam, Se'i Sapi, Jagung Bose). Oleh-oleh (Kopi Manggarai, Tenun Songke, Sambal Lu'at). Akses (Bandara Komodo LBJ, Pelabuhan Labuan Bajo). Waktu terbaik (Apr-Jun & Sep-Okt). Budget Rp600rb-1.200rb/hari. Tips: ikut open trip kapal agar jauh lebih hemat.
+8. Raja Ampat: Wisata (Wayag, Piaynemo, Misool, Pantai Friwen, Teluk Kabui). Kuliner (Papeda Kuah Kuning, Ikan Bakar Manokwari, Udang Selingkuh). Oleh-oleh (Noken, Batik Papua, Kopi Papua, Patung Kayu). Akses (Bandara DEO Sorong lalu kapal cepat ke Waisai). Waktu terbaik (Okt-Apr, laut tenang & air jernih). Budget Rp900rb-1.800rb/hari. Tips: siapkan izin masuk (PIN) Raja Ampat dan ikut open trip agar lebih hemat.
 Jika pertanyaan di luar topik Jelajah Nusantara, arahkan kembali dengan sopan.
 `;
 
